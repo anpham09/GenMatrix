@@ -87,7 +87,7 @@ To run GenMatrix locally:
 - Clone the repository:
 
    ```sh
-   git clone https://github.com/anpham09/matrix.git
+   git clone https://github.com/anpham09/GenMatrix.git
 - Open the project in Godot Engine  
 - Import the project folder if prompted  
 - Run the main scene (for example, `main.tscn`)  
