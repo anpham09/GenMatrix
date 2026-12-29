@@ -471,6 +471,21 @@ _data = {
 &"lift": SubResource("Animation_otd44")
 }
 
+[sub_resource type="Animation" id="Animation_lpcmj"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(-309, -986)]
+}
+
 [sub_resource type="Animation" id="Animation_ll54g"]
 resource_name = "lift"
 length = 2.6
@@ -488,7 +503,13 @@ tracks/0/keys = {
 "values": [Vector2(-309, -986), Vector2(-309, -1134), Vector2(-357, -1135)]
 }
 
-[sub_resource type="Animation" id="Animation_lpcmj"]
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_6asf4"]
+_data = {
+&"RESET": SubResource("Animation_lpcmj"),
+&"lift": SubResource("Animation_ll54g")
+}
+
+[sub_resource type="Animation" id="Animation_6asf4"]
 length = 0.001
 tracks/0/type = "value"
 tracks/0/imported = false
@@ -500,13 +521,7 @@ tracks/0/keys = {
 "times": PackedFloat32Array(0),
 "transitions": PackedFloat32Array(1),
 "update": 0,
-"values": [Vector2(-309, -986)]
-}
-
-[sub_resource type="AnimationLibrary" id="AnimationLibrary_6asf4"]
-_data = {
-&"RESET": SubResource("Animation_lpcmj"),
-&"lift": SubResource("Animation_ll54g")
+"values": [Vector2(-759, -1088)]
 }
 
 [sub_resource type="Animation" id="Animation_ejvlo"]
@@ -524,21 +539,6 @@ tracks/0/keys = {
 "transitions": PackedFloat32Array(1, 1),
 "update": 0,
 "values": [Vector2(-759, -1049), Vector2(-759, -1266)]
-}
-
-[sub_resource type="Animation" id="Animation_6asf4"]
-length = 0.001
-tracks/0/type = "value"
-tracks/0/imported = false
-tracks/0/enabled = true
-tracks/0/path = NodePath(".:position")
-tracks/0/interp = 1
-tracks/0/loop_wrap = true
-tracks/0/keys = {
-"times": PackedFloat32Array(0),
-"transitions": PackedFloat32Array(1),
-"update": 0,
-"values": [Vector2(-759, -1088)]
 }
 
 [sub_resource type="AnimationLibrary" id="AnimationLibrary_bh3oi"]
@@ -578,7 +578,7 @@ position = Vector2(-452, -1083)
 
 [node name="Player" parent="." instance=ExtResource("2_413bc")]
 unique_name_in_owner = true
-position = Vector2(200, -1414)
+position = Vector2(49, 18)
 script = ExtResource("4_nqbjj")
 
 [node name="AudioAdjust" parent="Player" instance=ExtResource("8_ll54g")]
@@ -674,14 +674,12 @@ offset_bottom = 32.0
 
 [node name="EndGame2" parent="Player" instance=ExtResource("15_ta5s5")]
 unique_name_in_owner = true
-visible = false
 offset_left = -281.112
 offset_top = -127.000015
 offset_right = -281.112
 offset_bottom = -127.000015
 
 [node name="FinalQuiz2" parent="Player" instance=ExtResource("16_ejvlo")]
-visible = false
 z_index = 4095
 offset_left = -468.0
 offset_top = -209.00002
